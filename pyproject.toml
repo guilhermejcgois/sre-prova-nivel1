@@ -1,0 +1,9 @@
+[project]
+name = "sre-prova-nivel1"
+version = "0.1.0"
+description = "Aplicação criada para a prova do curso de SRE da Alura."
+readme = "README.md"
+requires-python = ">=3.9.13"
+dependencies = [
+    "flask>=3.1.3",
+]

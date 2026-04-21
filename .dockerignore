@@ -1,0 +1,9 @@
+.venv/
+.git/
+.env
+.python-version
+__pycache__/
+*.pyc
+*.pyo
+tests/
+README.md

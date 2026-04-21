@@ -1,0 +1,6 @@
+# Variáveis de ambiente
+.env
+
+# uv
+.venv/
+.python-version
